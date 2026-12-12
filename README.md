@@ -139,7 +139,7 @@ vantai/
 <img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/header-more-work.svg" alt="MORE WORK" width="520" />
 
 <a href="https://github.com/9xaku/akukit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=9xaku&repo=coachless&bg_color=0A0A0C&border_color=1F1F26&title_color=B23A48&text_color=A8A8B0&icon_color=6B7B8C" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=9xaku&repo=akukit&bg_color=0A0A0C&border_color=1F1F26&title_color=B23A48&text_color=A8A8B0&icon_color=6B7B8C" />
 </a>
 
 </div>
