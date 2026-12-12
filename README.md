@@ -1,142 +1,104 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF007F,50:7C3AED,100:00E5FF&height=260&section=header&text=AKU&fontSize=100&fontColor=ffffff&animation=twinkling&fontAlignY=42&desc=Frontend%20Developer%20%E2%80%A2%20Istanbul&descSize=22&descAlignY=66" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0C,45:2B0A10,100:8B1E2D&height=250&section=header&text=aku&fontSize=96&fontColor=D8D8DC&fontAlignY=38&animation=fadeIn&desc=%E2%80%9CIn%20this%20world%2C%20wherever%20there%20is%20light%2C%20there%20are%20also%20shadows.%E2%80%9D&descSize=16&descColor=8A8A92&descAlignY=62" width="100%" />
 
-<a href="https://github.com/9xaku">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=28&duration=2800&pause=900&color=00E5FF&center=true&vCenter=true&random=false&width=900&height=60&lines=Hey+%F0%9F%91%8B+I'm+Aku;Frontend+Developer;C%23+%7C+C%2B%2B+%7C+TypeScript+%7C+React;Turning+Coffee+Into+Code+%E2%98%95;Building+things+that+look+good+and+run+fast" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=B23A48&center=true&vCenter=true&width=820&height=50&lines=Frontend+Developer;Full-Stack+Tinkerer;C%23+%7C+C%2B%2B+%7C+PHP+%7C+TypeScript;Dark+interfaces.+Quiet+mind.;Turning+Coffee+Into+Code" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=9xaku&label=Profile%20Views&color=FF007F&style=for-the-badge&labelColor=1A1B27" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/9xaku?label=Followers&style=for-the-badge&logo=github&logoColor=white&labelColor=1A1B27&color=00E5FF" alt="Followers" />
-<img src="https://img.shields.io/github/stars/9xaku?label=Stars&style=for-the-badge&logo=github&logoColor=white&labelColor=1A1B27&color=7C3AED" alt="Stars" />
+<img src="https://img.shields.io/badge/Istanbul-Turkey-0A0A0C?style=for-the-badge&labelColor=0A0A0C&color=1F1F26" />
+<img src="https://img.shields.io/badge/Status-Awake_at_3AM-0A0A0C?style=for-the-badge&labelColor=0A0A0C&color=8B1E2D" />
+<img src="https://img.shields.io/badge/Mood-Melancholic-0A0A0C?style=for-the-badge&labelColor=0A0A0C&color=4A5568" />
 
 <br/><br/>
 
-<a href="https://discord.gg/hgAvUUY6KP"><img src="https://img.shields.io/badge/Discord-neverlose.acc-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1A1B27" alt="Discord" /></a>
-<a href="https://www.instagram.com/kaan_.fer/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1A1B27" alt="Instagram" /></a>
-<a href="https://open.spotify.com/user/k08qj76asyvrzbhjunmx4iwik"><img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white&labelColor=1A1B27" alt="Spotify" /></a>
-<a href="mailto:akugamabusiness@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A1B27" alt="Email" /></a>
+<a href="https://discord.gg/guY4RfBu3K"><img src="https://img.shields.io/badge/Discord-0A0A0C?style=for-the-badge&logo=discord&logoColor=B23A48&labelColor=0A0A0C&color=1F1F26" /></a>
+<a href="https://www.instagram.com/kaan_.fer/?hl=en"><img src="https://img.shields.io/badge/Instagram-0A0A0C?style=for-the-badge&logo=instagram&logoColor=B23A48&labelColor=0A0A0C&color=1F1F26" /></a>
+<a href="https://open.spotify.com/user/k08qj76asyvrzbhjunmx4iwik?si=c752c4686c6f4f8d"><img src="https://img.shields.io/badge/Spotify-0A0A0C?style=for-the-badge&logo=spotify&logoColor=B23A48&labelColor=0A0A0C&color=1F1F26" /></a>
+<a href="mailto:akugamabusiness@gmail.com"><img src="https://img.shields.io/badge/Email-0A0A0C?style=for-the-badge&logo=gmail&logoColor=B23A48&labelColor=0A0A0C&color=1F1F26" /></a>
 
 </div>
 
 <br/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A0A0C,50:1A0A0E,100:0A0A0C&height=1&section=header" width="100%" />
 
-## 👾 &nbsp;About Me
+<div align="center">
 
-<table>
-<tr>
-<td width="62%" valign="top">
+### &#9632; ABOUT
 
-```yaml
-name:      Aku
-role:      Frontend Developer
-location:  Istanbul, Turkey 🇹🇷
-focus:     Modern web UIs, performance, clean design
-also_into: C++ / Win32 tooling, game-related projects
-fuel:      Coffee, music, late-night commits
+</div>
+
+```text
+> whoami
+aku
+
+> role
+frontend developer
+
+> location
+istanbul, turkey
+
+> philosophy
+build quietly. ship honestly. let the work speak.
+
+> currently
+learning, breaking things, fixing them at night
 ```
 
-</td>
-<td width="38%" align="center" valign="middle">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3500&pause=700&color=FF007F&vCenter=true&width=280&height=90&lines=%3E+whoami;aku+%E2%80%94+frontend-dev;%3E+status;building+something+cool...;%3E+open_to;collabs+%26+new+ideas" alt="terminal" />
-
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🛠️ &nbsp;Tech Stack
+<br/>
 
 <div align="center">
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,ts,js,php,html,css,react,tailwind,dotnet&theme=dark&perline=10" alt="Languages and frameworks" />
-</a>
+### &#9632; ARSENAL
 
-<br/>
-
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio,vite,nodejs,figma&theme=dark&perline=10" alt="Tools" />
-</a>
+<img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,php,react,tailwind,dotnet,git,github,vscode,visualstudio&theme=dark&perline=14" alt="Tech Stack" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🚀 &nbsp;Featured Projects
+<br/>
 
 <div align="center">
 
-<a href="https://github.com/9xaku/vantai">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=9xaku&repo=vantai&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF007F&icon_color=00E5FF&text_color=ffffff" alt="vantai" />
-</a>
+### &#9632; STATISTICS
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=9xaku&show_icons=true&hide_border=false&border_color=1F1F26&bg_color=0A0A0C&title_color=B23A48&icon_color=6B7B8C&text_color=A8A8B0&ring_color=8B1E2D&include_all_commits=true&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=9xaku&layout=compact&hide_border=false&border_color=1F1F26&bg_color=0A0A0C&title_color=B23A48&text_color=A8A8B0&langs_count=8" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=9xaku&theme=dark&hide_border=false&border_radius=4&background=0A0A0C&stroke=1F1F26&ring=B23A48&fire=B23A48&currStreakNum=D8D8DC&sideNums=D8D8DC&currStreakLabel=B23A48&sideLabels=8A8A92&dates=5A5A62" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### &#9632; FEATURED WORK
+
 <a href="https://github.com/9xaku/coachless">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=9xaku&repo=coachless&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF007F&icon_color=00E5FF&text_color=ffffff" alt="coachless" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=9xaku&repo=coachless&bg_color=0A0A0C&border_color=1F1F26&title_color=B23A48&text_color=A8A8B0&icon_color=6B7B8C" />
 </a>
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 📊 &nbsp;GitHub Stats
+<br/>
 
 <div align="center">
 
-<img height="190" src="https://github-readme-stats.vercel.app/api?username=9xaku&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF007F&icon_color=00E5FF&text_color=ffffff&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=9xaku&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=FF007F&text_color=ffffff&langs_count=8" alt="Top languages" />
+### &#9632; ACTIVITY
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=9xaku&bg_color=0A0A0C&color=A8A8B0&line=8B1E2D&point=D8D8DC&area=true&area_color=8B1E2D&hide_border=true&radius=4" width="100%" />
+
+</div>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=9xaku&theme=synthwave&hide_border=true&background=0D1117&stroke=FF007F&ring=00E5FF&fire=FF5F1F&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=FF007F&sideLabels=ffffff&dates=ffffff" alt="GitHub streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=9xaku&bg_color=0D1117&color=00E5FF&line=FF007F&point=ffffff&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity graph" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🏆 &nbsp;Trophies
-
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=9xaku&theme=onedark&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="Trophies" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=400&size=15&duration=4000&pause=1500&color=6B7B8C&center=true&vCenter=true&width=700&height=40&lines=I+am+not+the+protagonist+of+this+story.;Still+writing+code+in+the+dark.;Every+bug+is+just+another+scar." alt="Quote" />
 
 </div>
 
-## 🐍 &nbsp;Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/9xaku/9xaku/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/9xaku/9xaku/output/github-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/9xaku/9xaku/output/github-snake-dark.svg" />
-</picture>
-
-</div>
-
-## 💬 &nbsp;Let's Connect
-
-<div align="center">
-
-<a href="https://discord.gg/hgAvUUY6KP">
-  <img src="https://img.shields.io/badge/JOIN%20MY%20DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=1A1B27" height="40" alt="Join my Discord" />
-</a>
-
-<br/><br/>
-
-<sub>Discord: <b>neverlose.acc</b> &nbsp;•&nbsp; Always open to collabs and new ideas</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF007F,50:7C3AED,100:00E5FF&height=140&section=footer" width="100%" alt="footer" />
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B1E2D,55:2B0A10,100:0A0A0C&height=140&section=footer&reversal=false" width="100%" />
