@@ -25,7 +25,7 @@
 
 <div align="center">
 
-### &#9632; ABOUT
+<img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/header-about.svg" alt="ABOUT" width="520" />
 
 </div>
 
@@ -53,7 +53,7 @@ learning, breaking things, fixing them at night
 
 <div align="center">
 
-### &#9632; FLAGSHIP PROJECT
+<img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/header-flagship.svg" alt="FLAGSHIP PROJECT" width="520" />
 
 <a href="https://github.com/9xaku/vantai">
   <img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/vantai-card.svg" alt="vantai" width="100%" />
@@ -111,7 +111,7 @@ vantai/
 
 <div align="center">
 
-### &#9632; ARSENAL
+<img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/header-arsenal.svg" alt="ARSENAL" width="520" />
 
 <img src="https://skillicons.dev/icons?i=cs,cpp,html,css,js,ts,php,react,tailwind,dotnet,git,github,vscode,visualstudio&theme=dark&perline=14" alt="Tech Stack" />
 
@@ -121,7 +121,7 @@ vantai/
 
 <div align="center">
 
-### &#9632; STATISTICS
+<img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/header-statistics.svg" alt="STATISTICS" width="520" />
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=9xaku&show_icons=true&hide_border=false&border_color=1F1F26&bg_color=0A0A0C&title_color=B23A48&icon_color=6B7B8C&text_color=A8A8B0&ring_color=8B1E2D&include_all_commits=true&count_private=true" />
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=9xaku&layout=compact&hide_border=false&border_color=1F1F26&bg_color=0A0A0C&title_color=B23A48&text_color=A8A8B0&langs_count=8" />
@@ -136,21 +136,11 @@ vantai/
 
 <div align="center">
 
-### &#9632; MORE WORK
+<img src="https://raw.githubusercontent.com/9xaku/9xaku/main/assets/header-more-work.svg" alt="MORE WORK" width="520" />
 
 <a href="https://github.com/9xaku/coachless">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=9xaku&repo=coachless&bg_color=0A0A0C&border_color=1F1F26&title_color=B23A48&text_color=A8A8B0&icon_color=6B7B8C" />
 </a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-### &#9632; ACTIVITY
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=9xaku&bg_color=0A0A0C&color=A8A8B0&line=8B1E2D&point=D8D8DC&area=true&area_color=8B1E2D&hide_border=true&radius=4" width="100%" />
 
 </div>
 
